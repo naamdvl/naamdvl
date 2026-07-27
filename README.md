@@ -23,10 +23,7 @@
 - [🔗 EduVota](https://github.com/naamdvl/EduVota) - Proyecto para gestionar candidatos en votaciones institucionales.  
 - [🔗 Extension De Descargas](https://github.com/naamdvl/Extension-Descargas-YT) - Proyecto para descargas de videos online.  
 
-## ⚙️ Estadísticas GitHub  
-![naamdvl's Stats](https://github-readme-stats.vercel.app/api?username=naamdvl&theme=vue-dark&show_icons=true&hide_border=true&count_private=true) 
-
 ## 📫 ¡Conéctate conmigo!  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/andres-aroca-269042368/)  
 
-[![Email](https://img.shields.io/badge/Email-andresaroca921@gmail.com-blue?style=for-the-badge&logo=gmail)](mailto:andresaroca921@gmail.com) 
+[![Email](https://img.shields.io/badge/Email-andresaroca921@gmail.com-blue?style=for-the-badge&logo=gmail)](mailto:andresaroca721@gmail.com) 
