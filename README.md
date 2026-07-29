@@ -26,4 +26,4 @@
 ## 📫 ¡Conéctate conmigo!  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/andres-aroca-269042368/)  
 
-[![Email](https://img.shields.io/badge/Email-andresaroca921@gmail.com-blue?style=for-the-badge&logo=gmail)](mailto:andresaroca721@gmail.com) 
+[![Email](https://img.shields.io/badge/Email-andresaroca721@gmail.com-blue?style=for-the-badge&logo=gmail)](mailto:andresaroca721@gmail.com) 
